@@ -43,12 +43,24 @@ nbt:
 
 Tuy nhiên, ``nbt`` cũng đóng vai trò đặc biệt khi config. Hiện tại nó chỉ có bấm để chạy script/lệnh, và có thể thêm trong tương lai.
 
-## ``leftclickcommands``
+## ``<left/right>clickcommands``
 ```yaml
 nbt:
   # ...
-  leftclickcommands:
+  leftclickcommands: # hoặc rightclickcommands
   - 'Lệnh 1'
   - 'Lệnh 2'
   # ...
 ```
+
+Nó là tổng hợp gồm nhiều lệnh khác nhau. Xem https://github.com/nahkd123/nahkdAPI/wiki/(VIE)-Command-Scripting để biết thêm thông tin về cách config lệnh.
+
+## ``<left/right>clickscript``
+```yaml
+nbt:
+  # ...
+  leftclickscript: 'abc.yml' # hoặc rightclickscript: 'abc.yml'
+  # ...
+```
+
+Cũng giống như ``<left/right>clickcommands``, nhưng thay vì chạy lệnh, nó sẽ chạy script.
